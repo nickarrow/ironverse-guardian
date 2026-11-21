@@ -125,6 +125,21 @@ files:
     created: '2026-03-22T21:33:33.496204+00:00'
     modified: '2026-03-22T21:33:33.496204+00:00'
     owner: jzoutis
+  Starforged/Journals/Session 0.md:
+    checksum: a94c1bdf23bceb9bb6be78dbabf4027776f3ecad3068eb319d20063bdcb90876
+    created: '2026-11-21T22:51:26.180673+00:00'
+    modified: '2026-11-21T22:51:26.180673+00:00'
+    owner: elder-nerd-games
+  Starforged/Starforged.md:
+    checksum: 29accbfcc39380f3edaef7a064e49da5456ab001c12a232d9d3012d1d80b9bbb
+    created: '2026-11-21T22:51:26.180768+00:00'
+    modified: '2026-11-21T22:51:26.180768+00:00'
+    owner: elder-nerd-games
+  Starforged/Truths.md:
+    checksum: aa670275b4305c655ad04b70220452c85d3ae324cc6b3c6eaaa952e9a328b320
+    created: '2026-11-21T22:51:26.180827+00:00'
+    modified: '2026-11-21T22:51:26.180827+00:00'
+    owner: elder-nerd-games
   Sundered Isles - Patrocia/Attachments/1-house-grandduul.png:
     checksum: 278b557a68343d575e1f3d7b49fcd1e37366d46191bd9db5b61f84974ae5769d
     created: '2026-07-14T00:47:13.257896+00:00'
@@ -3050,6 +3065,9 @@ folders:
   Ironsworn - The Rustlands:
     created: '2026-04-13T02:52:00.833798+00:00'
     structural_owner: danten66
+  Starforged:
+    created: '2026-11-21T22:51:26.180556+00:00'
+    structural_owner: elder-nerd-games
   Starforged Root:
     created: '2026-03-22T21:33:33.496095+00:00'
     structural_owner: jzoutis
