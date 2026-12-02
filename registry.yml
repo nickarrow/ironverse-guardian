@@ -120,6 +120,26 @@ files:
     created: '2025-12-31T04:59:31.082903+00:00'
     modified: '2026-02-08T00:22:49.408772+00:00'
     owner: nickarrow
+  Samariverse/Characters/Char.md:
+    checksum: 8ddd5e1b4140fadeefcdaf378fbd8b0fdaff79e799b6d5b47d3cd638f81c3272
+    created: '2026-12-02T14:30:34.237403+00:00'
+    modified: '2026-12-02T14:30:34.237403+00:00'
+    owner: a2aurelius
+  Samariverse/Journals/Session 0.md:
+    checksum: a94c1bdf23bceb9bb6be78dbabf4027776f3ecad3068eb319d20063bdcb90876
+    created: '2026-12-02T14:30:34.237535+00:00'
+    modified: '2026-12-02T14:30:34.237535+00:00'
+    owner: a2aurelius
+  Samariverse/Samariverse.md:
+    checksum: 72d9bc8f882c29f2a07db8224470c77d6b3acac06aa26032c2fb04882f191efe
+    created: '2026-12-02T14:30:34.237586+00:00'
+    modified: '2026-12-02T14:30:34.237586+00:00'
+    owner: a2aurelius
+  Samariverse/Truths.md:
+    checksum: 0a48c6e2909cfe057a7bcaaa83882cc8f416bd5fecc5f8a936fb993b56b67066
+    created: '2026-12-02T14:30:34.237630+00:00'
+    modified: '2026-12-02T14:30:34.237630+00:00'
+    owner: a2aurelius
   Starforged Root/Barille Black/Truths.md:
     checksum: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
     created: '2026-03-22T21:33:33.496204+00:00'
@@ -3070,6 +3090,9 @@ folders:
   Ironsworn - The Rustlands:
     created: '2026-04-13T02:52:00.833798+00:00'
     structural_owner: danten66
+  Samariverse:
+    created: '2026-12-02T14:30:34.237243+00:00'
+    structural_owner: a2aurelius
   Starforged:
     created: '2026-11-21T22:51:26.180556+00:00'
     structural_owner: elder-nerd-games
