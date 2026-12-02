@@ -120,25 +120,60 @@ files:
     created: '2025-12-31T04:59:31.082903+00:00'
     modified: '2026-02-08T00:22:49.408772+00:00'
     owner: nickarrow
-  Samariverse/Characters/Char.md:
-    checksum: 8ddd5e1b4140fadeefcdaf378fbd8b0fdaff79e799b6d5b47d3cd638f81c3272
-    created: '2026-12-02T14:30:34.237403+00:00'
-    modified: '2026-12-02T14:30:34.237403+00:00'
+  Samariverse/Characters/Khinara.md:
+    checksum: c3e34f8c120728d4999307571abb19b35a209a3e0f6bea74d50637c9ef98c6dd
+    created: '2026-12-02T15:30:55.841884+00:00'
+    modified: '2026-12-02T15:30:55.841884+00:00'
+    owner: a2aurelius
+  Samariverse/Characters/Khion.md:
+    checksum: 11acdc6d1e10114dfa9204ff072fc65f5b4bb1affe81801e702a2041282bb2e9
+    created: '2026-12-02T15:30:55.841957+00:00'
+    modified: '2026-12-02T15:30:55.841957+00:00'
+    owner: a2aurelius
+  Samariverse/Characters/Maya.md:
+    checksum: 4a32adb09f1b2b8ea4fd772cfcce52a722cb5511906a54c3b955b7c92aebd8ac
+    created: '2026-12-02T15:30:55.842002+00:00'
+    modified: '2026-12-02T15:30:55.842002+00:00'
+    owner: a2aurelius
+  Samariverse/Characters/NPC generations.md:
+    checksum: bf3e1f3e2390ffb32416ee309ca4d7fb8abfe01fb00e2ee0cc3c06347904a2cc
+    created: '2026-12-02T15:30:55.842050+00:00'
+    modified: '2026-12-02T15:30:55.842050+00:00'
+    owner: a2aurelius
+  Samariverse/Characters/Sarria.md:
+    checksum: 0b76138bbcb5e5a3c53eff4da6cca0ea8aa46e85494365e7f17d80a5a869d2ff
+    created: '2026-12-02T15:30:55.842091+00:00'
+    modified: '2026-12-02T15:30:55.842091+00:00'
+    owner: a2aurelius
+  Samariverse/Custom Content/Oracles/Pronouns.md:
+    checksum: 91e22d118fc44ab845f1ab46349a656fa2f34d6879795db70c62faf74023c26e
+    created: '2026-12-02T15:30:55.842141+00:00'
+    modified: '2026-12-02T15:30:55.842141+00:00'
+    owner: a2aurelius
+  Samariverse/INDEX.md:
+    checksum: 72d9bc8f882c29f2a07db8224470c77d6b3acac06aa26032c2fb04882f191efe
+    created: '2026-12-02T14:30:34.237586+00:00'
+    modified: '2026-12-02T15:30:55.842188+00:00'
     owner: a2aurelius
   Samariverse/Journals/Session 0.md:
     checksum: a94c1bdf23bceb9bb6be78dbabf4027776f3ecad3068eb319d20063bdcb90876
     created: '2026-12-02T14:30:34.237535+00:00'
     modified: '2026-12-02T14:30:34.237535+00:00'
     owner: a2aurelius
-  Samariverse/Samariverse.md:
-    checksum: 72d9bc8f882c29f2a07db8224470c77d6b3acac06aa26032c2fb04882f191efe
-    created: '2026-12-02T14:30:34.237586+00:00'
-    modified: '2026-12-02T14:30:34.237586+00:00'
+  Samariverse/TRUTHS.md:
+    checksum: a8d60b7036b3edbef44855911a72acd6b48123215ced34f07e6f354cc5d55859
+    created: '2026-12-02T15:30:55.842222+00:00'
+    modified: '2026-12-02T15:30:55.842222+00:00'
     owner: a2aurelius
   Samariverse/Truths.md:
     checksum: 0a48c6e2909cfe057a7bcaaa83882cc8f416bd5fecc5f8a936fb993b56b67066
     created: '2026-12-02T14:30:34.237630+00:00'
     modified: '2026-12-02T14:30:34.237630+00:00'
+    owner: a2aurelius
+  Samariverse/VOWS/Kill beast and avenge sister's death.md:
+    checksum: 337a802d780228572baeff89a1caced99b5bc2a22d00d85ae819c6af585f71ed
+    created: '2026-12-02T15:30:55.842259+00:00'
+    modified: '2026-12-02T15:30:55.842259+00:00'
     owner: a2aurelius
   Starforged Root/Barille Black/Truths.md:
     checksum: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
