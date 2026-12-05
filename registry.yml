@@ -196,15 +196,20 @@ files:
     modified: '2026-12-02T15:30:55.842188+00:00'
     owner: a2aurelius
   Samariverse/Journals/KHION POV/Prologue (Khion).md:
-    checksum: ed03353266c993ea9afb9900a3ca688ddec1656941b1ca15ee1650a022616dfa
+    checksum: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
     created: '2026-12-05T11:06:54.879079+00:00'
-    modified: '2026-12-05T11:06:54.879079+00:00'
+    modified: '2026-12-05T11:20:04.746012+00:00'
     owner: a2aurelius
   Samariverse/Journals/Mona POV/Prologue (Mona).md:
     checksum: 75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070
     created: '2026-12-05T11:07:22.593890+00:00'
     modified: '2026-12-05T11:07:35.859669+00:00'
     owner: samboosi
+  Samariverse/Journals/PROLOGUE.md:
+    checksum: 315f15a252f1d9bb393e9a584769b38d3411d15b63adebc6fabcebe9f224c4a8
+    created: '2026-12-05T11:20:04.746147+00:00'
+    modified: '2026-12-05T11:20:04.746147+00:00'
+    owner: a2aurelius
   Samariverse/Khion concept.png:
     checksum: e5bdce3aed9c3bd832072bc6eb70cf43fe86346da37e94b0e31ea46d26141959
     created: '2026-12-05T09:44:33.196417+00:00'
