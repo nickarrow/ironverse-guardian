@@ -211,9 +211,9 @@ files:
     modified: '2026-12-05T11:31:20.126501+00:00'
     owner: a2aurelius
   Mona (Lisa) and Khionu Reeves/Journals/Mona POV/Session 1.md:
-    checksum: 2e6be6a24fc400cabc36c189348932a90617965f80743a33ae2bed1dffc767a3
+    checksum: 03c28dbee25727587c4e9283a15bd765437a04043e6dcc63410a57e2fddabef7
     created: '2026-12-05T11:42:26.695340+00:00'
-    modified: '2026-12-05T13:39:37.249624+00:00'
+    modified: '2026-12-05T14:06:50.153326+00:00'
     owner: samboosi
   Mona (Lisa) and Khionu Reeves/Journals/PROLOGUE.md:
     checksum: 4dcb172367ec70375334a9151d512f695a1a0cc8c9ceabe7208219dd494e2bb3
@@ -230,10 +230,15 @@ files:
     created: '2026-12-05T10:38:24.385872+00:00'
     modified: '2026-12-05T11:31:20.127682+00:00'
     owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/Locations/Longwood Village.md:
+    checksum: 2296aa45d58df7155452c0c3f374846f874d323cc3d2e1195dcfc75dee137b00
+    created: '2026-12-05T14:06:50.153449+00:00'
+    modified: '2026-12-05T14:06:50.153449+00:00'
+    owner: samboosi
   Mona (Lisa) and Khionu Reeves/Locations/Moonbridge.md:
-    checksum: 4346d5ee7b8fb8156c5943bea2349547066f5e5715c0ae4d0548215c8fc73b9e
+    checksum: e2bc800a7a1149290201ddeb1550d313068e165a262f69e9d31fd2d5cd3f1ad8
     created: '2026-12-05T10:16:15.411628+00:00'
-    modified: '2026-12-05T11:31:20.127740+00:00'
+    modified: '2026-12-05T14:06:50.153474+00:00'
     owner: samboosi
   Mona (Lisa) and Khionu Reeves/Locations/Whitebrook.md:
     checksum: 0883841288fdd9db3a112259b25e4461725b480389ee51d6db1b83077388ca83
