@@ -151,9 +151,9 @@ files:
     modified: '2026-12-05T10:16:44.942392+00:00'
     owner: a2aurelius
   Samariverse/Characters/Mona.md:
-    checksum: dd95fa73a31ec72caea4784768382d4385dfe10dfaebce69383e155dbd1628eb
+    checksum: a7f26764d71cf4d1da2766f1d41cc112992d9ca0b87f8693410d71b683b5537f
     created: '2026-12-05T10:16:15.411500+00:00'
-    modified: '2026-12-05T10:27:14.090144+00:00'
+    modified: '2026-12-05T10:31:33.289938+00:00'
     owner: samboosi
   Samariverse/Characters/NPC generator.md:
     checksum: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
@@ -200,6 +200,11 @@ files:
     created: '2026-12-05T09:44:33.196417+00:00'
     modified: '2026-12-05T09:44:33.196417+00:00'
     owner: a2aurelius
+  Samariverse/Progress/Find and Kill Beast (Avenge Sister).md:
+    checksum: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    created: '2026-12-05T10:31:33.290061+00:00'
+    modified: '2026-12-05T10:31:33.290061+00:00'
+    owner: samboosi
   Samariverse/TRUTHS.md:
     checksum: bcfb0f0ad582a910a29b03e0a53f92395797fa8fa0baed35cad1c5e609ac763d
     created: '2026-12-02T15:30:55.842222+00:00'
