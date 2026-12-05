@@ -115,6 +115,116 @@ files:
     created: '2026-01-07T03:37:12.771398+00:00'
     modified: '2026-02-08T00:21:51.780339+00:00'
     owner: nickarrow
+  Mona (Lisa) and Khionu Reeves/Characters/Khion.md:
+    checksum: 1e48dbead2c5eafae5b715511d8d3391876f1932ecabfe3d4d063ae862e40a99
+    created: '2026-12-02T15:30:55.841957+00:00'
+    modified: '2026-12-05T11:31:20.125707+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/Characters/Mona.md:
+    checksum: 829b54999440a6330338e2fe2afd79451f3eece439837938291228b4593c1c43
+    created: '2026-12-05T10:16:15.411500+00:00'
+    modified: '2026-12-05T11:31:20.125797+00:00'
+    owner: samboosi
+  Mona (Lisa) and Khionu Reeves/Characters/NPC generator.md:
+    checksum: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+    created: '2026-12-05T10:16:44.942469+00:00'
+    modified: '2026-12-05T11:31:20.125859+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/Characters/NPCS/Khinara.md:
+    checksum: d5183749b361042f222679de4d17dacacc387625ad154be3515ab41a7c0c24d4
+    created: '2026-12-02T15:30:55.841884+00:00'
+    modified: '2026-12-05T11:31:20.125933+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/Characters/NPCS/Maya.md:
+    checksum: 4a32adb09f1b2b8ea4fd772cfcce52a722cb5511906a54c3b955b7c92aebd8ac
+    created: '2026-12-02T15:30:55.842002+00:00'
+    modified: '2026-12-05T11:31:20.125999+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/Characters/NPCS/Mila.md:
+    checksum: 9d372ebeb8cc8a63481a5ab1b8f0c79d1cd0b5cf912151ebfa329599421997c2
+    created: '2026-12-05T10:16:15.411557+00:00'
+    modified: '2026-12-05T11:31:20.126062+00:00'
+    owner: samboosi
+  Mona (Lisa) and Khionu Reeves/Characters/NPCS/Sarria.md:
+    checksum: e8aa66de299c7f9b26d19f3ccba207c72227d917a7dbe8abd8d985cca2669794
+    created: '2026-12-02T15:30:55.842091+00:00'
+    modified: '2026-12-05T11:31:20.126122+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/Characters/NPCS/Sendra.md:
+    checksum: ae5263cfd608608168eece578ebcfd73a439e1e09e76c19bcf6f8c07a7000684
+    created: '2026-12-05T11:25:18.039520+00:00'
+    modified: '2026-12-05T11:31:20.126188+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/Characters/NPCS/Wynne.md:
+    checksum: 6c31c7e16c4bded8586621901dc3f74e6149c57d2c9b55d7be5d58542835f992
+    created: '2026-12-05T11:24:51.906421+00:00'
+    modified: '2026-12-05T11:31:20.126250+00:00'
+    owner: samboosi
+  Mona (Lisa) and Khionu Reeves/Custom Content/Oracles/Pronouns.md:
+    checksum: 91e22d118fc44ab845f1ab46349a656fa2f34d6879795db70c62faf74023c26e
+    created: '2026-12-02T15:30:55.842141+00:00'
+    modified: '2026-12-05T11:31:20.126311+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/GUIDE FOR BOSA.md:
+    checksum: cfb9c1ad66c011434532eb1cebbda3591f2aa0762edf664a9abf490ab96bf135
+    created: '2026-12-05T09:44:33.195255+00:00'
+    modified: '2026-12-05T11:31:20.126347+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/INDEX.md:
+    checksum: 72d9bc8f882c29f2a07db8224470c77d6b3acac06aa26032c2fb04882f191efe
+    created: '2026-12-02T14:30:34.237586+00:00'
+    modified: '2026-12-05T11:31:20.126384+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/Journals/KHION POV/Prologue (Khion).md:
+    checksum: 7ea579b913764a00434fa831f4336fdc89502b84b1f12398eac96918250e7dd2
+    created: '2026-12-05T11:06:54.879079+00:00'
+    modified: '2026-12-05T11:31:20.126445+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/Journals/Mona POV/Prologue (Mona).md:
+    checksum: 4c551420e48eccf8ab90d85d478850afd0e27b1aef2e48973a20cd623383ec6c
+    created: '2026-12-05T11:31:20.126501+00:00'
+    modified: '2026-12-05T11:31:20.126501+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/Journals/PROLOGUE.md:
+    checksum: 4dcb172367ec70375334a9151d512f695a1a0cc8c9ceabe7208219dd494e2bb3
+    created: '2026-12-05T11:20:04.746147+00:00'
+    modified: '2026-12-05T11:31:20.126553+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/Khion concept.png:
+    checksum: e5bdce3aed9c3bd832072bc6eb70cf43fe86346da37e94b0e31ea46d26141959
+    created: '2026-12-05T09:44:33.196417+00:00'
+    modified: '2026-12-05T11:31:20.127602+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/Locations/Frosthill.md:
+    checksum: 89f17e4d4db50638b8d9827feeed23f175bebff047218ec7e711ef7e161a4010
+    created: '2026-12-05T10:38:24.385872+00:00'
+    modified: '2026-12-05T11:31:20.127682+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/Locations/Moonbridge.md:
+    checksum: 4346d5ee7b8fb8156c5943bea2349547066f5e5715c0ae4d0548215c8fc73b9e
+    created: '2026-12-05T10:16:15.411628+00:00'
+    modified: '2026-12-05T11:31:20.127740+00:00'
+    owner: samboosi
+  Mona (Lisa) and Khionu Reeves/Progress/Find and Kill Beast (Avenge Sister).md:
+    checksum: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    created: '2026-12-05T10:31:33.290061+00:00'
+    modified: '2026-12-05T11:31:20.127790+00:00'
+    owner: samboosi
+  Mona (Lisa) and Khionu Reeves/TRUTHS.md:
+    checksum: bcfb0f0ad582a910a29b03e0a53f92395797fa8fa0baed35cad1c5e609ac763d
+    created: '2026-12-02T15:30:55.842222+00:00'
+    modified: '2026-12-05T11:31:20.127833+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/VOWS/Become Invulnerable.md:
+    checksum: c3f3d8995b0ab764f5a66d62965abbc70f236811b4ed83ddd1c625e7bc3230aa
+    created: '2026-12-05T11:00:59.835339+00:00'
+    modified: '2026-12-05T11:31:20.127880+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/VOWS/Find and Kill Beast (Avenge Sister).md:
+    checksum: 0560d2d9d9c22888c15f55d11dd59cc09112f4ab12cc5c25e9b0cd0f65f3c4bd
+    created: '2026-12-02T15:30:55.842259+00:00'
+    modified: '2026-12-05T11:31:20.127925+00:00'
+    owner: a2aurelius
   Pasted image 20261205181420.png:
     checksum: 6732d3f27b5956d2b0546375a97791d5939e55283cf34f5378b2f36de21e4ba5
     created: '2026-12-05T09:44:33.194843+00:00'
@@ -145,120 +255,15 @@ files:
     created: '2025-12-31T04:59:31.082903+00:00'
     modified: '2026-02-08T00:22:49.408772+00:00'
     owner: nickarrow
-  Samariverse/Characters/Khion.md:
-    checksum: 1e48dbead2c5eafae5b715511d8d3391876f1932ecabfe3d4d063ae862e40a99
-    created: '2026-12-02T15:30:55.841957+00:00'
-    modified: '2026-12-05T10:16:44.942392+00:00'
-    owner: a2aurelius
-  Samariverse/Characters/Mona.md:
-    checksum: 829b54999440a6330338e2fe2afd79451f3eece439837938291228b4593c1c43
-    created: '2026-12-05T10:16:15.411500+00:00'
-    modified: '2026-12-05T10:32:03.176644+00:00'
-    owner: samboosi
-  Samariverse/Characters/NPC generator.md:
-    checksum: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
-    created: '2026-12-05T10:16:44.942469+00:00'
-    modified: '2026-12-05T10:16:44.942469+00:00'
-    owner: a2aurelius
-  Samariverse/Characters/NPCS/Khinara.md:
-    checksum: d5183749b361042f222679de4d17dacacc387625ad154be3515ab41a7c0c24d4
-    created: '2026-12-02T15:30:55.841884+00:00'
-    modified: '2026-12-05T10:16:44.942570+00:00'
-    owner: a2aurelius
-  Samariverse/Characters/NPCS/Maya.md:
-    checksum: 4a32adb09f1b2b8ea4fd772cfcce52a722cb5511906a54c3b955b7c92aebd8ac
-    created: '2026-12-02T15:30:55.842002+00:00'
-    modified: '2026-12-05T10:16:44.942640+00:00'
-    owner: a2aurelius
-  Samariverse/Characters/NPCS/Mila.md:
-    checksum: 9d372ebeb8cc8a63481a5ab1b8f0c79d1cd0b5cf912151ebfa329599421997c2
-    created: '2026-12-05T10:16:15.411557+00:00'
-    modified: '2026-12-05T11:00:46.409638+00:00'
-    owner: samboosi
-  Samariverse/Characters/NPCS/Sarria.md:
-    checksum: e8aa66de299c7f9b26d19f3ccba207c72227d917a7dbe8abd8d985cca2669794
-    created: '2026-12-02T15:30:55.842091+00:00'
-    modified: '2026-12-05T10:16:44.942709+00:00'
-    owner: a2aurelius
-  Samariverse/Characters/NPCS/Sendra.md:
-    checksum: ae5263cfd608608168eece578ebcfd73a439e1e09e76c19bcf6f8c07a7000684
-    created: '2026-12-05T11:25:18.039520+00:00'
-    modified: '2026-12-05T11:25:18.039520+00:00'
-    owner: a2aurelius
-  Samariverse/Characters/NPCS/Wynne.md:
-    checksum: 6c31c7e16c4bded8586621901dc3f74e6149c57d2c9b55d7be5d58542835f992
-    created: '2026-12-05T11:24:51.906421+00:00'
-    modified: '2026-12-05T11:24:51.906421+00:00'
-    owner: samboosi
-  Samariverse/Custom Content/Oracles/Pronouns.md:
-    checksum: 91e22d118fc44ab845f1ab46349a656fa2f34d6879795db70c62faf74023c26e
-    created: '2026-12-02T15:30:55.842141+00:00'
-    modified: '2026-12-02T15:30:55.842141+00:00'
-    owner: a2aurelius
-  Samariverse/GUIDE FOR BOSA.md:
-    checksum: cfb9c1ad66c011434532eb1cebbda3591f2aa0762edf664a9abf490ab96bf135
-    created: '2026-12-05T09:44:33.195255+00:00'
-    modified: '2026-12-05T09:44:33.195255+00:00'
-    owner: a2aurelius
-  Samariverse/INDEX.md:
-    checksum: 72d9bc8f882c29f2a07db8224470c77d6b3acac06aa26032c2fb04882f191efe
-    created: '2026-12-02T14:30:34.237586+00:00'
-    modified: '2026-12-02T15:30:55.842188+00:00'
-    owner: a2aurelius
-  Samariverse/Journals/KHION POV/Prologue (Khion).md:
-    checksum: 7ea579b913764a00434fa831f4336fdc89502b84b1f12398eac96918250e7dd2
-    created: '2026-12-05T11:06:54.879079+00:00'
-    modified: '2026-12-05T11:29:04.353206+00:00'
-    owner: a2aurelius
   Samariverse/Journals/Mona POV/Prologue (Mona).md:
     checksum: 4836d0db4279ebd9620f4146ba826e1e38336ab2e7d263e62bee13d97c51ac12
     created: '2026-12-05T11:07:22.593890+00:00'
     modified: '2026-12-05T11:29:17.776140+00:00'
     owner: samboosi
-  Samariverse/Journals/PROLOGUE.md:
-    checksum: 4dcb172367ec70375334a9151d512f695a1a0cc8c9ceabe7208219dd494e2bb3
-    created: '2026-12-05T11:20:04.746147+00:00'
-    modified: '2026-12-05T11:25:18.039585+00:00'
-    owner: a2aurelius
-  Samariverse/Khion concept.png:
-    checksum: e5bdce3aed9c3bd832072bc6eb70cf43fe86346da37e94b0e31ea46d26141959
-    created: '2026-12-05T09:44:33.196417+00:00'
-    modified: '2026-12-05T09:44:33.196417+00:00'
-    owner: a2aurelius
-  Samariverse/Locations/Frosthill.md:
-    checksum: 89f17e4d4db50638b8d9827feeed23f175bebff047218ec7e711ef7e161a4010
-    created: '2026-12-05T10:38:24.385872+00:00'
-    modified: '2026-12-05T10:41:51.520594+00:00'
-    owner: a2aurelius
-  Samariverse/Locations/Moonbridge.md:
-    checksum: 4346d5ee7b8fb8156c5943bea2349547066f5e5715c0ae4d0548215c8fc73b9e
-    created: '2026-12-05T10:16:15.411628+00:00'
-    modified: '2026-12-05T10:34:06.764012+00:00'
-    owner: samboosi
-  Samariverse/Progress/Find and Kill Beast (Avenge Sister).md:
-    checksum: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
-    created: '2026-12-05T10:31:33.290061+00:00'
-    modified: '2026-12-05T10:31:33.290061+00:00'
-    owner: samboosi
-  Samariverse/TRUTHS.md:
-    checksum: bcfb0f0ad582a910a29b03e0a53f92395797fa8fa0baed35cad1c5e609ac763d
-    created: '2026-12-02T15:30:55.842222+00:00'
-    modified: '2026-12-05T09:44:33.196461+00:00'
-    owner: a2aurelius
   Samariverse/Truths.md:
     checksum: 0a48c6e2909cfe057a7bcaaa83882cc8f416bd5fecc5f8a936fb993b56b67066
     created: '2026-12-02T14:30:34.237630+00:00'
     modified: '2026-12-02T14:30:34.237630+00:00'
-    owner: a2aurelius
-  Samariverse/VOWS/Become Invulnerable.md:
-    checksum: c3f3d8995b0ab764f5a66d62965abbc70f236811b4ed83ddd1c625e7bc3230aa
-    created: '2026-12-05T11:00:59.835339+00:00'
-    modified: '2026-12-05T11:00:59.835339+00:00'
-    owner: a2aurelius
-  Samariverse/VOWS/Find and Kill Beast (Avenge Sister).md:
-    checksum: c460da3627cb9b91a2660e040c079f2cf24d48bd7b00c4415acf411de27a6691
-    created: '2026-12-02T15:30:55.842259+00:00'
-    modified: '2026-12-05T10:16:44.942767+00:00'
     owner: a2aurelius
   Starforged Root/Barille Black/Truths.md:
     checksum: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
@@ -3210,6 +3215,9 @@ folders:
   Ironsworn - The Rustlands:
     created: '2026-04-13T02:52:00.833798+00:00'
     structural_owner: danten66
+  Mona (Lisa) and Khionu Reeves:
+    created: '2026-12-05T11:31:20.125580+00:00'
+    structural_owner: a2aurelius
   Samariverse:
     created: '2026-12-02T14:30:34.237243+00:00'
     structural_owner: a2aurelius
