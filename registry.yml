@@ -115,20 +115,40 @@ files:
     created: '2026-01-07T03:37:12.771398+00:00'
     modified: '2026-02-08T00:21:51.780339+00:00'
     owner: nickarrow
+  Pasted image 20261205181420.png:
+    checksum: 6732d3f27b5956d2b0546375a97791d5939e55283cf34f5378b2f36de21e4ba5
+    created: '2026-12-05T09:44:33.194843+00:00'
+    modified: '2026-12-05T09:44:33.194843+00:00'
+    owner: a2aurelius
+  Pasted image 20261205183901.png:
+    checksum: 8a20636a8c34be5840c6ed93a3353c596412e43cc6fd66831fa3e25cb046080d
+    created: '2026-12-05T09:44:33.194934+00:00'
+    modified: '2026-12-05T09:44:33.194934+00:00'
+    owner: a2aurelius
+  Pasted image 20261205183943.png:
+    checksum: a6fd3f3fd33400a9720371925cd55bb23e2350ea820278b2f2dfc1e7bf51458e
+    created: '2026-12-05T09:44:33.194999+00:00'
+    modified: '2026-12-05T09:44:33.194999+00:00'
+    owner: a2aurelius
+  Pasted image 20261205184028.png:
+    checksum: 8fe671ff48609dba24c1c1d023c5bb16498d8581ecb055902b1c0863c525d235
+    created: '2026-12-05T09:44:33.195064+00:00'
+    modified: '2026-12-05T09:44:33.195064+00:00'
+    owner: a2aurelius
   README.md:
     checksum: 29570d27aa1289ceaaf183a3516f06da3bd19ca43f03b04982573e622fd7a8ce
     created: '2025-12-31T04:59:31.082903+00:00'
     modified: '2026-02-08T00:22:49.408772+00:00'
     owner: nickarrow
   Samariverse/Characters/Khinara.md:
-    checksum: c3e34f8c120728d4999307571abb19b35a209a3e0f6bea74d50637c9ef98c6dd
+    checksum: d5183749b361042f222679de4d17dacacc387625ad154be3515ab41a7c0c24d4
     created: '2026-12-02T15:30:55.841884+00:00'
-    modified: '2026-12-02T15:30:55.841884+00:00'
+    modified: '2026-12-05T09:44:33.195102+00:00'
     owner: a2aurelius
   Samariverse/Characters/Khion.md:
-    checksum: 11acdc6d1e10114dfa9204ff072fc65f5b4bb1affe81801e702a2041282bb2e9
+    checksum: 3c22388a3d4f023450e417668a4f4b0af5b8b46a973c7ec023a36efc12f73fb1
     created: '2026-12-02T15:30:55.841957+00:00'
-    modified: '2026-12-02T15:30:55.841957+00:00'
+    modified: '2026-12-05T09:44:33.195133+00:00'
     owner: a2aurelius
   Samariverse/Characters/Maya.md:
     checksum: 4a32adb09f1b2b8ea4fd772cfcce52a722cb5511906a54c3b955b7c92aebd8ac
@@ -136,19 +156,24 @@ files:
     modified: '2026-12-02T15:30:55.842002+00:00'
     owner: a2aurelius
   Samariverse/Characters/NPCS/NPC generations.md:
-    checksum: bf3e1f3e2390ffb32416ee309ca4d7fb8abfe01fb00e2ee0cc3c06347904a2cc
+    checksum: 3b19e9768ede354096bf415ed05f70b7e48c52c2f06d10b2c921e773d2b2317d
     created: '2026-12-02T15:30:55.842050+00:00'
-    modified: '2026-12-03T07:42:29.137126+00:00'
+    modified: '2026-12-05T09:44:33.195167+00:00'
     owner: a2aurelius
   Samariverse/Characters/Sarria.md:
-    checksum: 0b76138bbcb5e5a3c53eff4da6cca0ea8aa46e85494365e7f17d80a5a869d2ff
+    checksum: e8aa66de299c7f9b26d19f3ccba207c72227d917a7dbe8abd8d985cca2669794
     created: '2026-12-02T15:30:55.842091+00:00'
-    modified: '2026-12-02T15:30:55.842091+00:00'
+    modified: '2026-12-05T09:44:33.195198+00:00'
     owner: a2aurelius
   Samariverse/Custom Content/Oracles/Pronouns.md:
     checksum: 91e22d118fc44ab845f1ab46349a656fa2f34d6879795db70c62faf74023c26e
     created: '2026-12-02T15:30:55.842141+00:00'
     modified: '2026-12-02T15:30:55.842141+00:00'
+    owner: a2aurelius
+  Samariverse/GUIDE FOR BOSA.md:
+    checksum: cfb9c1ad66c011434532eb1cebbda3591f2aa0762edf664a9abf490ab96bf135
+    created: '2026-12-05T09:44:33.195255+00:00'
+    modified: '2026-12-05T09:44:33.195255+00:00'
     owner: a2aurelius
   Samariverse/INDEX.md:
     checksum: 72d9bc8f882c29f2a07db8224470c77d6b3acac06aa26032c2fb04882f191efe
@@ -160,10 +185,15 @@ files:
     created: '2026-12-02T14:30:34.237535+00:00'
     modified: '2026-12-02T14:30:34.237535+00:00'
     owner: a2aurelius
+  Samariverse/Khion concept.png:
+    checksum: e5bdce3aed9c3bd832072bc6eb70cf43fe86346da37e94b0e31ea46d26141959
+    created: '2026-12-05T09:44:33.196417+00:00'
+    modified: '2026-12-05T09:44:33.196417+00:00'
+    owner: a2aurelius
   Samariverse/TRUTHS.md:
-    checksum: a8d60b7036b3edbef44855911a72acd6b48123215ced34f07e6f354cc5d55859
+    checksum: bcfb0f0ad582a910a29b03e0a53f92395797fa8fa0baed35cad1c5e609ac763d
     created: '2026-12-02T15:30:55.842222+00:00'
-    modified: '2026-12-02T15:30:55.842222+00:00'
+    modified: '2026-12-05T09:44:33.196461+00:00'
     owner: a2aurelius
   Samariverse/Truths.md:
     checksum: 0a48c6e2909cfe057a7bcaaa83882cc8f416bd5fecc5f8a936fb993b56b67066
