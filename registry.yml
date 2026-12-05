@@ -180,6 +180,11 @@ files:
     created: '2026-12-02T15:30:55.842091+00:00'
     modified: '2026-12-05T10:16:44.942709+00:00'
     owner: a2aurelius
+  Samariverse/Characters/NPCS/Wynne.md:
+    checksum: 6c31c7e16c4bded8586621901dc3f74e6149c57d2c9b55d7be5d58542835f992
+    created: '2026-12-05T11:24:51.906421+00:00'
+    modified: '2026-12-05T11:24:51.906421+00:00'
+    owner: samboosi
   Samariverse/Custom Content/Oracles/Pronouns.md:
     checksum: 91e22d118fc44ab845f1ab46349a656fa2f34d6879795db70c62faf74023c26e
     created: '2026-12-02T15:30:55.842141+00:00'
@@ -201,9 +206,9 @@ files:
     modified: '2026-12-05T11:20:04.746012+00:00'
     owner: a2aurelius
   Samariverse/Journals/Mona POV/Prologue (Mona).md:
-    checksum: 75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070
+    checksum: 4c551420e48eccf8ab90d85d478850afd0e27b1aef2e48973a20cd623383ec6c
     created: '2026-12-05T11:07:22.593890+00:00'
-    modified: '2026-12-05T11:07:35.859669+00:00'
+    modified: '2026-12-05T11:24:51.906463+00:00'
     owner: samboosi
   Samariverse/Journals/PROLOGUE.md:
     checksum: 315f15a252f1d9bb393e9a584769b38d3411d15b63adebc6fabcebe9f224c4a8
