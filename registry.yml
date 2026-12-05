@@ -176,9 +176,14 @@ files:
     modified: '2026-12-05T11:36:28.007193+00:00'
     owner: a2aurelius
   Mona (Lisa) and Khionu Reeves/Journals/KHION POV/Prologue (Khion).md:
-    checksum: 7ea579b913764a00434fa831f4336fdc89502b84b1f12398eac96918250e7dd2
+    checksum: 97d7465990119262d14960dd9ab18ff2c9e22f34e9b55329cbaa02cc7f59d430
     created: '2026-12-05T11:06:54.879079+00:00'
-    modified: '2026-12-05T11:31:20.126445+00:00'
+    modified: '2026-12-05T11:42:45.727457+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/Journals/KHION POV/Session 1.md:
+    checksum: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    created: '2026-12-05T11:42:45.727605+00:00'
+    modified: '2026-12-05T11:42:45.727605+00:00'
     owner: a2aurelius
   Mona (Lisa) and Khionu Reeves/Journals/Mona POV/Prologue (Mona).md:
     checksum: 4c551420e48eccf8ab90d85d478850afd0e27b1aef2e48973a20cd623383ec6c
@@ -229,6 +234,11 @@ files:
     checksum: 0560d2d9d9c22888c15f55d11dd59cc09112f4ab12cc5c25e9b0cd0f65f3c4bd
     created: '2026-12-02T15:30:55.842259+00:00'
     modified: '2026-12-05T11:31:20.127925+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/VOWS/Stop Sendra.md:
+    checksum: 83696424aaedff10d3239f66e50e4ef3ebf8a28227dd019ea74d66e8c580aa38
+    created: '2026-12-05T11:42:45.727662+00:00'
+    modified: '2026-12-05T11:42:45.727662+00:00'
     owner: a2aurelius
   Mona (Lisa) and Khionu Reeves/VOWS/Stop Wynne.md:
     checksum: 9fab6af50ac490272d18f6f4034ad71c16e9cd5ed330fc5b3b33caefcfc5e203
