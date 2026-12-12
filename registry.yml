@@ -116,9 +116,9 @@ files:
     modified: '2026-02-08T00:21:51.780339+00:00'
     owner: nickarrow
   Mona (Lisa) and Khionu Reeves/Characters/Khion.md:
-    checksum: c7c246138d140a975183ff66d8cc7dc4c6eb60806a02f57f9b41130961209434
+    checksum: 7aadc55bc9d23c39eaa91da594e9ab43e866cd4a5f8d09976b59cddcec21f979
     created: '2026-12-02T15:30:55.841957+00:00'
-    modified: '2026-12-12T11:51:05.052632+00:00'
+    modified: '2026-12-12T12:30:59.143011+00:00'
     owner: a2aurelius
   Mona (Lisa) and Khionu Reeves/Characters/Mona.md:
     checksum: 8453d275749435a121c0aafda4373835d510fd4975aae017c7a6eb7daa9e2153
@@ -196,9 +196,9 @@ files:
     modified: '2026-12-05T11:36:28.007193+00:00'
     owner: a2aurelius
   Mona (Lisa) and Khionu Reeves/Journals/JOINT POV/Session 1.md:
-    checksum: bc6d7c49c4d4b2723b0793a43722b38e9b1d3010f2a9c12bf12e8a0eb36a3105
+    checksum: d0b226a9c824cb250b87da66ca2c89dddb83980523481245bb43a4e3fc3cd871
     created: '2026-12-12T11:51:05.052780+00:00'
-    modified: '2026-12-12T11:51:05.052780+00:00'
+    modified: '2026-12-12T12:30:59.143072+00:00'
     owner: a2aurelius
   Mona (Lisa) and Khionu Reeves/Journals/KHION POV/Prologue (Khion).md:
     checksum: 97d7465990119262d14960dd9ab18ff2c9e22f34e9b55329cbaa02cc7f59d430
@@ -261,9 +261,19 @@ files:
     modified: '2026-12-05T11:31:20.127790+00:00'
     owner: samboosi
   Mona (Lisa) and Khionu Reeves/Progress/Guards.md:
-    checksum: 031642f5b94659b60b7a6730d2a6db1e98aa5fb7dbb84d103946ac533a72576a
+    checksum: 994b72898468009641a76a6621513f7377ca43760212b2414397f922c405c0b8
     created: '2026-12-12T11:51:05.052933+00:00'
-    modified: '2026-12-12T11:51:05.052933+00:00'
+    modified: '2026-12-12T12:30:59.143109+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/Progress/Wolfdogs.md:
+    checksum: 9a1620c72e6186dbbdfe42a556b697dafe7a12fbb0a7b328daca5f3b796e19e6
+    created: '2026-12-12T12:30:59.143296+00:00'
+    modified: '2026-12-12T12:30:59.143296+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/Progress/Wynne.md:
+    checksum: 7e28e7110a3877672a60fd7ecec2620f0e96e0cbc33378270f281fa9b37c1a28
+    created: '2026-12-12T12:30:59.143392+00:00'
+    modified: '2026-12-12T12:30:59.143392+00:00'
     owner: a2aurelius
   Mona (Lisa) and Khionu Reeves/TRUTHS.md:
     checksum: bcfb0f0ad582a910a29b03e0a53f92395797fa8fa0baed35cad1c5e609ac763d
