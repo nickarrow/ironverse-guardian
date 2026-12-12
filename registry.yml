@@ -116,9 +116,9 @@ files:
     modified: '2026-02-08T00:21:51.780339+00:00'
     owner: nickarrow
   Mona (Lisa) and Khionu Reeves/Characters/Khion.md:
-    checksum: 94aa9e35921ee24e2217114f9da07a39fa8ac0f9744a7b3c9daf322ffb0df37f
+    checksum: c7c246138d140a975183ff66d8cc7dc4c6eb60806a02f57f9b41130961209434
     created: '2026-12-02T15:30:55.841957+00:00'
-    modified: '2026-12-05T14:10:41.262011+00:00'
+    modified: '2026-12-12T11:51:05.052632+00:00'
     owner: a2aurelius
   Mona (Lisa) and Khionu Reeves/Characters/Mona.md:
     checksum: 8875d449bbdc62eb555874af2099af743c4a8e52883ae1291ca549ef311c48fb
@@ -195,15 +195,25 @@ files:
     created: '2026-12-02T14:30:34.237586+00:00'
     modified: '2026-12-05T11:36:28.007193+00:00'
     owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/Journals/JOINT POV/Session 1.md:
+    checksum: bc6d7c49c4d4b2723b0793a43722b38e9b1d3010f2a9c12bf12e8a0eb36a3105
+    created: '2026-12-12T11:51:05.052780+00:00'
+    modified: '2026-12-12T11:51:05.052780+00:00'
+    owner: a2aurelius
   Mona (Lisa) and Khionu Reeves/Journals/KHION POV/Prologue (Khion).md:
     checksum: 97d7465990119262d14960dd9ab18ff2c9e22f34e9b55329cbaa02cc7f59d430
     created: '2026-12-05T11:06:54.879079+00:00'
     modified: '2026-12-05T11:42:45.727457+00:00'
     owner: a2aurelius
-  Mona (Lisa) and Khionu Reeves/Journals/KHION POV/Session 1.md:
+  Mona (Lisa) and Khionu Reeves/Journals/KHION POV/Session 0.md:
     checksum: 4ed5a62fa716b0268ef5b1dfe6dc5ecbaf60a00ec04345b661009147d1066580
+    created: '2026-12-12T11:51:05.052855+00:00'
+    modified: '2026-12-12T11:51:05.052855+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/Journals/KHION POV/Session 1.md:
+    checksum: f5fc1d7a918111b974dc49c624ae69af3d0d51325ea8aa9ca06f2f1d08372174
     created: '2026-12-05T11:42:45.727605+00:00'
-    modified: '2026-12-06T10:08:34.246342+00:00'
+    modified: '2026-12-12T11:51:05.052883+00:00'
     owner: a2aurelius
   Mona (Lisa) and Khionu Reeves/Journals/Mona POV/Prologue (Mona).md:
     checksum: 4c551420e48eccf8ab90d85d478850afd0e27b1aef2e48973a20cd623383ec6c
@@ -250,6 +260,11 @@ files:
     created: '2026-12-05T10:31:33.290061+00:00'
     modified: '2026-12-05T11:31:20.127790+00:00'
     owner: samboosi
+  Mona (Lisa) and Khionu Reeves/Progress/Guards.md:
+    checksum: 031642f5b94659b60b7a6730d2a6db1e98aa5fb7dbb84d103946ac533a72576a
+    created: '2026-12-12T11:51:05.052933+00:00'
+    modified: '2026-12-12T11:51:05.052933+00:00'
+    owner: a2aurelius
   Mona (Lisa) and Khionu Reeves/TRUTHS.md:
     checksum: bcfb0f0ad582a910a29b03e0a53f92395797fa8fa0baed35cad1c5e609ac763d
     created: '2026-12-02T15:30:55.842222+00:00'
