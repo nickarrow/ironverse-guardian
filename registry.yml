@@ -116,9 +116,9 @@ files:
     modified: '2026-02-08T00:21:51.780339+00:00'
     owner: nickarrow
   Mona (Lisa) and Khionu Reeves/Characters/Khion.md:
-    checksum: c7c246138d140a975183ff66d8cc7dc4c6eb60806a02f57f9b41130961209434
+    checksum: c8027c6573b00c567b67afe8bc0d8abffca5798648c64ba2cc43b6bb2f58dade
     created: '2026-12-02T15:30:55.841957+00:00'
-    modified: '2026-12-12T12:34:11.691708+00:00'
+    modified: '2026-12-13T05:44:48.107908+00:00'
     owner: a2aurelius
   Mona (Lisa) and Khionu Reeves/Characters/Mona.md:
     checksum: 111d3290a28f5b53e84fb9dfcdf5fd134a03a030a070928ca3a2199b7b76f5e9
@@ -196,9 +196,9 @@ files:
     modified: '2026-12-05T11:36:28.007193+00:00'
     owner: a2aurelius
   Mona (Lisa) and Khionu Reeves/Journals/JOINT POV/Session 1.md:
-    checksum: cc91025bbf7675168b95aee4e4953c4ea76ee652b7a04181b38c73ad1b21b30e
+    checksum: dc965efe379e38ab1ff6f74eae81446b556b105dc76c3d41731060b5bad64d5e
     created: '2026-12-12T11:51:05.052780+00:00'
-    modified: '2026-12-12T12:34:11.691750+00:00'
+    modified: '2026-12-13T05:44:48.107949+00:00'
     owner: a2aurelius
   Mona (Lisa) and Khionu Reeves/Journals/KHION POV/Prologue (Khion).md:
     checksum: 97d7465990119262d14960dd9ab18ff2c9e22f34e9b55329cbaa02cc7f59d430
@@ -261,9 +261,14 @@ files:
     modified: '2026-12-05T11:31:20.127790+00:00'
     owner: samboosi
   Mona (Lisa) and Khionu Reeves/Progress/Guards.md:
-    checksum: 2e221e54b1fa191fda7131f34b5333086e7f5836132e3da0b0fa4d73f86e24d6
+    checksum: 09a7a7b04c2aecdf814b0b0501a87d283c2aa3488bc5baaba72b7a92e4ce4359
     created: '2026-12-12T11:51:05.052933+00:00'
-    modified: '2026-12-12T12:34:11.691771+00:00'
+    modified: '2026-12-13T05:44:48.107967+00:00'
+    owner: a2aurelius
+  Mona (Lisa) and Khionu Reeves/Progress/More guards.md:
+    checksum: afbfb2bfc18c5d9ffaf67199347e211b70f4e91fcebd46eccbda38cfb0683448
+    created: '2026-12-13T05:44:48.108042+00:00'
+    modified: '2026-12-13T05:44:48.108042+00:00'
     owner: a2aurelius
   Mona (Lisa) and Khionu Reeves/Progress/Wolfdogs.md:
     checksum: 9a1620c72e6186dbbdfe42a556b697dafe7a12fbb0a7b328daca5f3b796e19e6
